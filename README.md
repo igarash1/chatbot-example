@@ -4,7 +4,7 @@ An automated customer-support chatbot for e-commerce, built as a learning projec
 
 It answers **FAQ questions** and **looks up order/product information** using Gemini
 with Function Calling. The chat "brain" is a single, stateless, interface-agnostic core
-(`chat()`), first driven by a CLI and later by a web chat UI that reuses the same core.
+(`chat()`).
 
 The bot is **read-only**: it only reads FAQ/order data and never mutates state, so it
 cannot cancel orders or issue refunds. See the design docs for the reasoning.
